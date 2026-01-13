@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lab6 Artemenko</string>
+    <string name="network_connected">Підключено до мережі</string>
+    <string name="network_disconnected">Відключено від мережі</string>
+</resources>

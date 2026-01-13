@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Видаліть одну з цих двох тем, щоб уникнути конфлікту -->
+    <style name="Theme.Lab8obramenkoo" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
